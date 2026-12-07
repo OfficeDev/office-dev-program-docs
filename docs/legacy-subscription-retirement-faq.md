@@ -1,25 +1,36 @@
 ---
 title: Retirement of Microsoft 365 Legacy developer subscriptions
 description: Learn what's changing for legacy Microsoft 365 developer subscriptions, when it happens, and how to set up a new subscription and move your work.
-ms.date: 11/04/2026
+ms.date: 12/07/2026
 ms.localizationpriority: high
 ---
 
 # Retirement of Microsoft 365 Legacy developer subscriptions
 
-Microsoft 365 Developer Program is retiring legacy developer subscription (sandbox). If your subscription is labeled **Legacy sandbox** on your [Developer Program dashboard](https://developer.microsoft.com/microsoft-365/profile), this article explains what's changing, when it happens, and what you can do.
+Microsoft 365 Developer Program is retiring legacy developer subscription (sandbox). Developer subscriptions linked to a Visual Studio subscription acquired through Volume Licensing aren't affected by this retirement. For other subscriptions labeled **Legacy sandbox** on your [Developer Program dashboard](https://developer.microsoft.com/microsoft-365/profile), this article explains what's changing, when it happens, and what you can do.
 
 ## About this change
 
 ### Which subscriptions are affected?
 
-Your subscription is affected if it's labeled **Legacy sandbox** on your Developer Program dashboard. Instant sandboxes with add-on purchases enabled aren't affected. Please note that this change doesn't affect your Developer Program membership.
+Your subscription is affected if it's labeled **Legacy sandbox** on your Developer Program dashboard, unless it's linked to a Visual Studio subscription acquired through Volume Licensing. Instant sandboxes with add-on purchases enabled aren't affected. Please note that this change doesn't affect your Developer Program membership.
 
 ![Developer Program dashboard - Legacy sandbox](images/legacy-sandbox-label.png)
 
-### I have a Visual Studio subscription. Why is my subscription being retired?
+<a name="i-have-a-visual-studio-subscription-why-is-my-subscription-being-retired"></a>
 
-Legacy subscriptions are being retired for all members, including Visual Studio Professional and Enterprise subscribers. If you're still eligible, you can set up a new subscription, which supports add-on purchases. For details, see [Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription \| Microsoft Learn](join-with-visual-studio.md)
+### I have a Visual Studio subscription. Is my subscription being retired?
+
+It depends on how the Visual Studio subscription linked to your developer subscription was acquired:
+
+- **Volume Licensing:** Your linked developer subscription isn't affected by this retirement. Existing eligibility requirements and program terms still apply.
+- **Other channels, such as retail:** Your legacy developer subscription is affected by this retirement. If you're still eligible, you can set up a new subscription, which supports add-on purchases.
+
+If you're unsure how your Visual Studio subscription was acquired, check with your subscription administrator or [Visual Studio customer service](https://www.visualstudio.com/subscriptions/support/).
+
+For details about linking your subscriptions, see [Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription \| Microsoft Learn](join-with-visual-studio.md).
+
+The remaining retirement and migration guidance in this article applies only to subscriptions affected by this retirement.
 
 ### What happens to my legacy developer subscription?
 

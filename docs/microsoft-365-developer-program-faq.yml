@@ -2,7 +2,7 @@
 metadata:
   title: Microsoft 365 Developer Program FAQ
   description: Frequently asked questions about the Microsoft 365 Developer Program.
-  ms.date: 09/04/2026
+  ms.date: 12/07/2026
   ms.localizationpriority: high
 
 title: Microsoft 365 Developer Program FAQ
@@ -494,7 +494,7 @@ sections:
       - question: |
           My subscription shows an expiration date. Should I be concerned?
         answer: |
-          Not necessarily. Developer Program subscriptions are evaluated periodically and may display expiration dates in various Microsoft 365 administration experiences. Always refer to the Developer Program dashboard for the current status and expiration date of your subscription. If your subscription is labeled **Legacy sandbox**, see [Retirement of legacy Microsoft 365 developer subscriptions](legacy-subscription-retirement-faq.md).
+          Not necessarily. Developer Program subscriptions are evaluated periodically and may display expiration dates in various Microsoft 365 administration experiences. Always refer to the Developer Program dashboard for the current status and expiration date of your subscription. Developer subscriptions linked to a Visual Studio subscription acquired through Volume Licensing aren't affected by the legacy subscription retirement; existing eligibility requirements and program terms still apply. For other subscriptions labeled **Legacy sandbox**, see [Retirement of legacy Microsoft 365 developer subscriptions](legacy-subscription-retirement-faq.md).
 
       - question: |
           If my subscription is going to expire, how much time do I have before it is deleted?
