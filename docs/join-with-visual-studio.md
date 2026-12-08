@@ -1,7 +1,7 @@
 ---
 title: Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription
 description: Learn how eligible Visual Studio Professional and Enterprise subscribers can join the Microsoft 365 Developer Program and set up a Microsoft 365 E5 developer sandbox.
-ms.date: 12/07/2026
+ms.date: 12/08/2026
 ms.localizationpriority: high
 ---
 
@@ -21,9 +21,11 @@ If you have an eligible Visual Studio Professional standard or Visual Studio Ent
 
 ## Is my existing developer subscription affected by the legacy subscription retirement?
 
-Developer subscriptions linked to a Visual Studio subscription acquired through Volume Licensing aren't affected by the legacy subscription retirement. Existing eligibility requirements and program terms still apply.
+A temporary exemption currently applies to eligible Volume Licensing customers who don't yet have a supported way to set up a replacement developer subscription. Their linked Visual Studio subscription must be active and assigned to them. A Volume Licensing purchase alone doesn't guarantee an exemption. Existing eligibility requirements and program terms still apply.
 
-Legacy developer subscriptions linked to Visual Studio subscriptions acquired through other channels, such as retail, are affected. For details, see [Retirement of Microsoft 365 Legacy developer subscriptions](legacy-subscription-retirement-faq.md).
+If your Visual Studio subscription expires, is canceled, or is no longer assigned to you and you no longer qualify for Developer Program benefits, your developer subscription follows the [standard expiration timeline](microsoft-365-developer-program-faq.yml#what-happens-if-my-visual-studio-subscription-expires-).
+
+Legacy developer subscriptions linked to Visual Studio subscriptions acquired through other channels, such as retail or Azure, are affected. For details, see [Retirement of Microsoft 365 Legacy developer subscriptions](legacy-subscription-retirement-faq.md).
 
 ## How do I get a Microsoft 365 developer subscription?
 
