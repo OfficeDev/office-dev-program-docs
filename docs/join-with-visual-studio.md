@@ -1,7 +1,7 @@
 ---
 title: Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription
 description: Learn how eligible Visual Studio Professional and Enterprise subscribers can join the Microsoft 365 Developer Program and set up a Microsoft 365 E5 developer sandbox.
-ms.date: 09/04/2026
+ms.date: 12/08/2026
 ms.localizationpriority: high
 ---
 
@@ -18,6 +18,14 @@ If you have an eligible Visual Studio Professional standard or Visual Studio Ent
 > The only difference is that you can link your subscription to Visual Studio, as described below.
 >
 > If your sandbox has add-on commerce capability enabled, you can purchase eligible add-ons (such as Microsoft 365 Copilot) just like any other commercially enabled sandbox.
+
+## Is my existing developer subscription affected by the legacy subscription retirement?
+
+A temporary exemption currently applies to some legacy developer subscriptions linked to Visual Studio subscriptions acquired through Volume Licensing. To find out whether it applies to you, see [I have a Visual Studio subscription. Is my subscription being retired?](legacy-subscription-retirement-faq.md#i-have-a-visual-studio-subscription-is-my-subscription-being-retired)
+
+If your Visual Studio subscription expires, is canceled, or is no longer assigned to you and you no longer qualify for Developer Program benefits, your developer subscription follows the [standard expiration timeline](microsoft-365-developer-program-faq.yml#what-happens-if-my-visual-studio-subscription-expires-).
+
+Legacy developer subscriptions linked to Visual Studio subscriptions acquired through other channels, such as retail or Azure, are affected. For details, see [Retirement of Microsoft 365 Legacy developer subscriptions](legacy-subscription-retirement-faq.md).
 
 ## How do I get a Microsoft 365 developer subscription?
 
