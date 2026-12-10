@@ -40,7 +40,9 @@ The remaining retirement and migration guidance in this article applies to subsc
 
 - **If you’re no longer eligible:** your legacy subscription won’t be renewed. It expires at the end of its current term
 
-- After expiry, the subscription goes into read only state for 30 days and is permanently deleted 30 days later.
+- After expiry, the subscription goes into a read-only state for 30 days and is then permanently deleted.
+
+The following timeline applies if your subscription receives its final 60-day renewal. If it isn't renewed, it expires at the end of its current term and then follows the same read-only and deletion periods.
 
 | When | What happens | What you should do |
 |----|----|----|
@@ -52,7 +54,7 @@ The remaining retirement and migration guidance in this article applies to subsc
 
 ### Can I extend, convert, or transfer my legacy subscription?
 
-No, a legacy subscription cannot be renewed again, cannot be converted to a subscription with add-on purchases enabled, and its benefits can't be transferred to another subscription. To keep developing, you’ll have the option to set up a new tenant within the 60-day window, if you’re eligible. For eligibility details, see [Microsoft 365 Developer Program FAQ \| Microsoft Learn](microsoft-365-developer-program-faq.yml#who-qualifies-for-a-microsoft-365-e5-developer-subscription-).
+No. A legacy subscription can't be converted to a subscription with add-on purchases enabled, and its benefits can't be transferred to another subscription. It also can't be renewed again, unless it qualifies for the temporary [Volume Licensing exemption](#i-have-a-visual-studio-subscription-is-my-subscription-being-retired). To keep developing, you’ll have the option to set up a new tenant within the 60-day window, if you’re eligible. For eligibility details, see [Microsoft 365 Developer Program FAQ \| Microsoft Learn](microsoft-365-developer-program-faq.yml#who-qualifies-for-a-microsoft-365-e5-developer-subscription-).
 
 ## Set up a new subscription
 
@@ -62,7 +64,7 @@ For the full eligibility details, see [Microsoft 365 Developer Program FAQ \| Mi
 
 ### How do I set up a new subscription?
 
-If you're eligible, you can set up a free Microsoft 365 E5 developer subscription with 25 user licenses, It's provisioned as an instant sandbox with sample data, and it supports add-on purchases such as Microsoft 365 Copilot licenses. For detailed steps, see [Set up a Microsoft 365 developer sandbox subscription \| Microsoft Learn](microsoft-365-developer-program-get-started.md).
+If you're eligible, you can set up a free Microsoft 365 E5 developer subscription with 25 user licenses. It's provisioned as an instant sandbox with sample data, and it supports add-on purchases such as Microsoft 365 Copilot licenses. For detailed steps, see [Set up a Microsoft 365 developer sandbox subscription \| Microsoft Learn](microsoft-365-developer-program-get-started.md).
 
 ### Why do I need a billing account to set up the new subscription?
 
@@ -70,7 +72,7 @@ A billing account is required to set up a new sandbox. It's used to verify your 
 
 ### Can I set up the new subscription before my legacy one expires?
 
-Yes. If you're eligible, you will have the option to create a new subscription within that 60 days window. Setting up early gives you the most time to move your work.
+Yes. If you're eligible, you will have the option to create a new subscription within that 60-day window. Setting up early gives you the most time to move your work.
 
 ### Can I keep using my legacy subscription while I set up the new one?
 
@@ -110,7 +112,7 @@ No. Deletion is permanent and can't be reversed by you or by Microsoft. If you'r
 
 ### Where can I get help?
 
-**Checking whether the Volume Licensing exemption applies to you:** First confirm how your Visual Studio subscription was acquired and that it's active and assigned to you. Sign in to [Visual Studio subscriptions](https://my.visualstudio.com/subscriptions), or contact your subscription administrator or [Visual Studio subscriptions support](https://my.visualstudio.com/gethelp). If your subscription was acquired through Volume Licensing and you're still not sure whether the exemption applies, contact [ADD APPROVED SUPPORT ROUTE]. Include your Developer Program sign-in email, your sandbox domain (it ends in .onmicrosoft.com), and how your Visual Studio subscription was acquired.
+**Checking whether the Volume Licensing exemption applies to you:** First confirm how your Visual Studio subscription was acquired and that it's active and assigned to you. Sign in to [Visual Studio subscriptions](https://my.visualstudio.com/subscriptions), or contact your subscription administrator or [Visual Studio subscriptions support](https://my.visualstudio.com/gethelp). If your subscription was acquired through Volume Licensing and you're still not sure whether the exemption applies, email [dxipsup@microsoft.com](mailto:dxipsup@microsoft.com). Include your Developer Program sign-in email, your sandbox domain (it ends in .onmicrosoft.com), and how your Visual Studio subscription was acquired.
 
 **Setting up a new subscription:** If you have trouble setting up a new subscription, see the troubleshooting section of [Set up a Microsoft 365 developer sandbox subscription \| Microsoft Learn](microsoft-365-developer-program-get-started.md).
 
