@@ -43,7 +43,7 @@ You can also join the Microsoft 365 Developer Program and get a Microsoft 365 de
 ![Screenshot of the Microsoft 365 developer subscription tile on the Visual Studio benefits page](images/visual-studio-microsoft-365-tile.png)
 
 > [!NOTE]
-> If you have already set up your Microsoft 365 developer subscription, you can link it to an active Visual Studio subscription. On the subscription tile on your [Developer Program dashboard](https://developer.microsoft.com/en-us/microsoft-365/profile), click **Link with your Visual Studio subscription**.
+> If you have already set up your Microsoft 365 developer subscription, you can link it to an active Visual Studio subscription. On the subscription tile on your [Developer Program dashboard](https://developer.microsoft.com/microsoft-365/profile), click **Link with your Visual Studio subscription**.
 
 ## What is the difference between joining the program directly and joining with my Visual Studio subscription?
 
