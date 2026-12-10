@@ -110,7 +110,9 @@ No. Deletion is permanent and can't be reversed by you or by Microsoft. If you'r
 
 ### Where can I get help?
 
-If you have trouble setting up a new subscription, see the troubleshooting section of [Set up a Microsoft 365 developer sandbox subscription \| Microsoft Learn](microsoft-365-developer-program-get-started.md)
+**Checking whether the Volume Licensing exemption applies to you:** First confirm how your Visual Studio subscription was acquired and that it's active and assigned to you. Sign in to [Visual Studio subscriptions](https://my.visualstudio.com/subscriptions), or contact your subscription administrator or [Visual Studio subscriptions support](https://my.visualstudio.com/gethelp). If your subscription was acquired through Volume Licensing and you're still not sure whether the exemption applies, contact [ADD APPROVED SUPPORT ROUTE]. Include your Developer Program sign-in email, your sandbox domain (it ends in .onmicrosoft.com), and how your Visual Studio subscription was acquired.
+
+**Setting up a new subscription:** If you have trouble setting up a new subscription, see the troubleshooting section of [Set up a Microsoft 365 developer sandbox subscription \| Microsoft Learn](microsoft-365-developer-program-get-started.md).
 
 ### Which terms apply?
 
