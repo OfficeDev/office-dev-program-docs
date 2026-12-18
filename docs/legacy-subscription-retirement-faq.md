@@ -1,7 +1,7 @@
 ---
 title: Retirement of Microsoft 365 Legacy developer subscriptions
 description: Learn what's changing for legacy Microsoft 365 developer subscriptions, when it happens, and how to set up a new subscription and move your work.
-ms.date: 12/08/2026
+ms.date: 12/17/2026
 ms.localizationpriority: high
 ---
 
@@ -14,6 +14,9 @@ The Microsoft 365 Developer Program is retiring legacy developer subscriptions (
 ### Which subscriptions are affected?
 
 Your subscription is affected if it's labeled **Legacy sandbox** on your Developer Program dashboard, unless it qualifies for the temporary Volume Licensing exemption described below. The label alone doesn't determine whether your subscription qualifies for that exemption. Instant sandboxes with add-on purchases enabled aren't affected. Please note that this change doesn't affect your Developer Program membership.
+
+> [!IMPORTANT]
+> This retirement applies only to your legacy free Microsoft 365 E5 developer subscription. Subscriptions you purchased separately for the same tenant, such as subscriptions bought through the Microsoft 365 admin center, continue to be billed and renewed under their own terms and aren't canceled by this retirement. For details, see [What happens to subscriptions or licenses I purchased separately?](#what-happens-to-subscriptions-or-licenses-i-purchased-separately)
 
 ![Developer Program dashboard - Legacy sandbox](images/legacy-sandbox-label.png)
 
@@ -38,19 +41,28 @@ The remaining retirement and migration guidance in this article applies to subsc
 
 - **If you are eligible for a new subscription** \[See eligibility here [Welcome to the Microsoft 365 Developer Program \| Microsoft Learn](microsoft-365-developer-program.md)\], your legacy subscription receives one final 60-day renewal. When it’s applied, we’ll email you, and your Developer Program dashboard will show the expiry date. Before the expiration date, create a new developer subscription from your dashboard and move anything you want to keep.
 
-- **If you’re no longer eligible:** your legacy subscription won’t be renewed. It expires at the end of its current term
+- **If you’re no longer eligible:** your legacy subscription won’t be renewed. It expires at the end of its current term.
 
-- After expiry, the subscription goes into a read-only state for 30 days and is then permanently deleted.
+- After expiry, services that rely solely on your legacy E5 developer licenses enter a 30-day read-only/data-recovery period. Your legacy E5 developer subscription and data dependent solely on its licenses are then permanently deleted.
 
-The following timeline applies if your subscription receives its final 60-day renewal. If it isn't renewed, it expires at the end of its current term and then follows the same read-only and deletion periods.
+The following timeline applies to your legacy free Microsoft 365 E5 developer subscription if it receives its final 60-day renewal. If it isn't renewed, it expires at the end of its current term and then follows the same read-only and deletion periods. For separately purchased subscriptions, see [What happens to subscriptions or licenses I purchased separately?](#what-happens-to-subscriptions-or-licenses-i-purchased-separately)
 
 | When | What happens | What you should do |
 |----|----|----|
 | Day 0 (You're notified) | Your subscription gets its final 60-day renewal. | Check the expiry date on your Developer Program dashboard. |
-| Days 0–60 | Your legacy subscription stays active. | Move your work to your new subscription (if eligible) |
+| Days 0–60 | Your legacy subscription stays active. | Move your work to your new subscription (if eligible). |
 | Day 60 | Your legacy subscription expires. | Finish copying out anything you want to keep. |
-| Days 60–90 | Your legacy subscription is inactive and goes into read only state. Only the admin can sign in for data recovery. | Back up anything you still need. |
-| Day 90 | Your legacy subscription and all its data are permanently deleted. | Nothing can be recovered after this date. |
+| Days 60–90 | Services that rely solely on the expired E5 developer licenses enter the read-only/data-recovery period. Access provided by other valid, appropriately assigned licenses isn't affected by this retirement. | Back up anything you still need. |
+| Day 90 | Your legacy E5 developer subscription and data dependent solely on its licenses are permanently deleted. | Deleted data can't be recovered after this date. |
+
+### What happens to subscriptions or licenses I purchased separately?
+
+This retirement doesn't cancel subscriptions you purchased separately. Services and associated data that depend solely on the retiring E5 developer licenses follow the retirement schedule unless the affected users and workloads have other qualifying licenses assigned. A separately purchased subscription or add-on doesn't necessarily provide all required licenses. To continue using services such as Exchange Online, SharePoint, and Teams, make sure the affected users and workloads have licenses that provide the required access before the E5 developer subscription expires. Add-ons might also require a qualifying base license.
+
+Purchased licenses can't be transferred to your new developer sandbox. If you want to use a purchased subscription in your new sandbox, purchase it there separately and cancel the subscription in your old tenant when you no longer need it. Purchasing again doesn't transfer your existing data or settings.
+
+> [!CAUTION]
+> Before you cancel a paid subscription in your old tenant, make sure you've copied out everything you want to keep that depends on that subscription. Refund eligibility depends on the applicable cancellation window and purchase terms. For details, see [Cancel your Microsoft business subscription](/microsoft-365/commerce/cancel-your-subscription).
 
 ### Can I extend, convert, or transfer my legacy subscription?
 
@@ -82,7 +94,7 @@ Yes. Your legacy subscription remains active until its expiry date, which is sho
 
 ### What should I move before my subscription is deleted?
 
-Anything that exists only in your legacy subscription is deleted with it, and you're responsible for copying out anything you want to keep. Your new subscription is a separate tenant with a new domain name and tenant ID, so plan to re-create or redeploy your work rather than copy it across directly. Check these items:
+Services and associated data that depend solely on the retiring E5 developer licenses follow the retirement schedule unless the affected users and workloads have other qualifying licenses assigned. You're responsible for copying out anything you want to keep. Separately purchased subscriptions aren't canceled by this retirement, but they don't transfer to your new sandbox. If you're moving to a new developer sandbox, it's a separate tenant with a new domain name and tenant ID, so plan to re-create or redeploy your work rather than copy it across directly. Check these items:
 
 - **Apps and registrations:** Microsoft Entra app registrations (client IDs, secrets, certificates, redirect URIs, and API permissions), Teams app packages, SharePoint Framework (SPFx) solutions, Office add-ins, Copilot agents, and bot registrations. Register and deploy them again in your new subscription, then grant admin consent.
 
@@ -108,7 +120,7 @@ For eligibility details, see [Microsoft 365 Developer Program FAQ \| Microsoft L
 
 ### Can a deleted subscription be restored?
 
-No. Deletion is permanent and can't be reversed by you or by Microsoft. If you're eligible, you can set up a new subscription, but it won't include any of your previous data.
+No. Deletion of your legacy E5 developer subscription and data dependent solely on its licenses is permanent and can't be reversed by you or by Microsoft. If you're eligible, you can set up a new subscription, but it won't include any of your previous data.
 
 ### Where can I get help?
 
